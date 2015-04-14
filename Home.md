@@ -1,1 +1,1 @@
-Welcome to the linxianlong wiki!
+[Git学习笔记](/gitlearn)
